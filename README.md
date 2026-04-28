@@ -14,5 +14,5 @@ This project is focused on climate data analysis. This initial stage (Week 0) in
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/climate-challenge-week0.git](https://github.com/YOUR_USERNAME/climate-challenge-week0.git)
+git clone [https://github.com/Grateful-07/climate-challenge-week0.git](https://github.com/Grateful-07/climate-challenge-week0.git)
 cd climate-challenge-week0
